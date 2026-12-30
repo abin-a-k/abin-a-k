@@ -53,7 +53,7 @@ A Python-based cybersecurity application designed to analyze password strength, 
 
 Technologies: Python, Argon2id, zxcvbn
 
-"View Project Repository" (https://github.com/abin-a-k/Secure-Password-Analyzer-Hasher)
+[View Project Repository] (https://github.com/abin-a-k/Secure-Password-Analyzer-Hasher)
 
 2. DPDPA Compliance Ecosystem
 
@@ -61,18 +61,9 @@ Status: Completed
 
 An individual internship project focused on the DPDPA compliance ecosystem involving products, suppliers and clients.
 
-"View Internship Project" (https://github.com/abin-a-k/DPDP-Compliance-Ecosystem)
+[View Internship Project] (https://github.com/abin-a-k/DPDP-Compliance-Ecosystem)
 
 Projects in Development
-
-- Secure Network Infrastructure Design
-- Vulnerability Assessment & Threat Sandbox
-- Web Application Security Assessment Lab
-- API Security Assessment Lab
-- Threat Intelligence & IOC Investigation Platform
-- SOC/SIEM Detection & Threat-Hunting Lab
-
- Projects in Development 
 
 - Secure Network Infrastructure Design
 - Vulnerability Assessment & Threat Sandbox
