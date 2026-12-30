@@ -43,10 +43,34 @@ DPDPA Compliance Ecosystem – Products, Suppliers and Clients.
 
 [View DPDPA Compliance Ecosystem](https://github.com/abin-a-k/DPDP-Compliance-Ecosystem)
 
-🚀 Projects
+🚀 Cybersecurity Projects
 
-- DPDPA Compliance Ecosystem
-- Secure Password Analyzer & Hasher
+1. Secure Password Analyzer & Hasher
+
+Status: Completed
+
+A Python-based cybersecurity application designed to analyze password strength, generate secure password hashes using Argon2id, and verify passwords.
+
+Technologies: Python, Argon2id, zxcvbn
+
+"View Project Repository" (https://github.com/abin-a-k/Secure-Password-Analyzer-Hasher)
+
+2. DPDPA Compliance Ecosystem
+
+Status: Completed
+
+An individual internship project focused on the DPDPA compliance ecosystem involving products, suppliers and clients.
+
+"View Project Repository" (https://github.com/abin-a-k/DPDP-Compliance-Ecosystem)
+
+Upcoming Projects
+
+- Secure Network Infrastructure Design
+- Vulnerability Assessment & Threat Sandbox
+- Web Application Security Assessment Lab
+- API Security Assessment Lab
+- Threat Intelligence & IOC Investigation Platform
+- SOC/SIEM Detection & Threat-Hunting Lab
 
 🏆 Certifications & Professional Training
 
