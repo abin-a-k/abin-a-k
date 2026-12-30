@@ -39,7 +39,9 @@ Practical Assignments and Learning:
 Individual Project:
 DPDPA Compliance Ecosystem – Products, Suppliers and Clients.
 
-Project Repository:https://github.com/abin-a-k/DPDP-Compliance-Ecosystem
+**Project Repository:**
+
+[View DPDPA Compliance Ecosystem](https://github.com/abin-a-k/DPDP-Compliance-Ecosystem)
 
 🚀 Projects
 
