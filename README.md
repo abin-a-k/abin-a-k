@@ -61,9 +61,18 @@ Status: Completed
 
 An individual internship project focused on the DPDPA compliance ecosystem involving products, suppliers and clients.
 
-"View Project Repository" (https://github.com/abin-a-k/DPDP-Compliance-Ecosystem)
+"View Internship Project" (https://github.com/abin-a-k/DPDP-Compliance-Ecosystem)
 
-Upcoming Projects
+Projects in Development
+
+- Secure Network Infrastructure Design
+- Vulnerability Assessment & Threat Sandbox
+- Web Application Security Assessment Lab
+- API Security Assessment Lab
+- Threat Intelligence & IOC Investigation Platform
+- SOC/SIEM Detection & Threat-Hunting Lab
+
+ Projects in Development 
 
 - Secure Network Infrastructure Design
 - Vulnerability Assessment & Threat Sandbox
