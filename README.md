@@ -48,6 +48,29 @@ DPDPA Compliance Ecosystem – Products, Suppliers and Clients.
 - DPDPA Compliance Ecosystem
 - Secure Password Analyzer & Hasher
 
+🏆 Certifications & Professional Training
+
+Cybersecurity
+
+- Cisco Networking Academy – Introduction to Cybersecurity
+- Cisco Networking Academy – Ethical Hacker
+- Cisco Networking Academy – Networking Basics
+
+Additional Professional Training
+
+- IBM – AI Fundamentals
+- IBM – Getting Started with AI
+- IBM – Project Management Fundamentals
+- IBM – Job Application Essentials
+
+Security Training
+
+- Completed four OPSWAT internship training courses:
+  - OFSA
+  - OSSA
+  - OESA
+  - OWPA
+
 📚 Continuous Learning
 
 Currently developing my practical cybersecurity skills through hands-on projects, security labs, and technical learning.
