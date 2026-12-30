@@ -26,9 +26,20 @@ I'm a Bachelor of Computer Applications (BCA) student interested in cybersecurit
 
 Cyber Secured India – Global Internship 2026
 
-- Completed cybersecurity-related practical assignments.
-- Worked on the DPDPA Compliance Ecosystem project.
-- Gained practical exposure to cybersecurity concepts and security tools.
+Domain: Cybersecurity
+
+Practical Assignments and Learning:
+
+- Cisco Introduction to Cybersecurity.
+- Cisco Networking Basics.
+- OverTheWire Bandit challenges (Levels 0–10).
+- Lakera Agent Breaker practical labs.
+- DPDPA Compliance Ecosystem project.
+
+Individual Project:
+DPDPA Compliance Ecosystem – Products, Suppliers and Clients.
+
+Project Repository:https://github.com/abin-a-k/DPDP-Compliance-Ecosystem
 
 🚀 Projects
 
