@@ -1,16 +1,44 @@
-## Hi there 👋
+Hi, I'm Abin AK 👋
 
-<!--
-**abin-a-k/abin-a-k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Cybersecurity Professional | BCA Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Bachelor of Computer Applications (BCA) student interested in cybersecurity and information security. I'm passionate about learning how to identify security vulnerabilities, understand cyber threats, and build secure digital systems.
+
+🎯 Areas of Interest
+
+- Cybersecurity
+- Ethical Hacking
+- Application Security
+- Threat Intelligence
+- Digital Forensics
+
+🛠️ Technical Skills & Tools
+
+- Programming: Python, C
+- Operating Systems: Windows, Linux
+- Networking Fundamentals
+- Git and GitHub
+- Cybersecurity Fundamentals
+
+💼 Internship Experience
+
+Cyber Secured India – Global Internship 2026
+
+- Completed cybersecurity-related practical assignments.
+- Worked on the DPDPA Compliance Ecosystem project.
+- Gained practical exposure to cybersecurity concepts and security tools.
+
+🚀 Projects
+
+- DPDPA Compliance Ecosystem
+- Secure Password Analyzer & Hasher
+
+📚 Continuous Learning
+
+Currently developing my practical cybersecurity skills through hands-on projects, security labs, and technical learning.
+
+🤝 Connect With Me
+
+- GitHub: https://github.com/abin-a-k
