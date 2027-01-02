@@ -63,9 +63,18 @@ An individual internship project focused on the DPDPA compliance ecosystem invol
 
 [View Internship Project](https://github.com/abin-a-k/DPDP-Compliance-Ecosystem)
 
+
+### 3. Secure Network Infrastructure Design
+
+**Status:** Completed
+
+Designed and implemented a secure enterprise network using Cisco Packet Tracer, including VLAN segmentation, inter-VLAN routing, ACLs, and switch port security.
+
+**Repository:** [View Project](https://github.com/abin-a-k/Secure-Network-Infrastructure-Design)
+
+
 Projects in Development
 
-- Secure Network Infrastructure Design
 - Vulnerability Assessment & Threat Sandbox
 - Web Application Security Assessment Lab
 - API Security Assessment Lab
